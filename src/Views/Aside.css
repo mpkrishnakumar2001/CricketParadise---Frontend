@@ -1,0 +1,138 @@
+/* =========================
+   ASIDE
+========================= */
+
+.sideAside {
+    width: 7.5%;
+    height: 100%;
+
+    background-image: linear-gradient(to top, #000000, #046e5e);
+
+    padding: 5px;
+
+    flex-shrink: 0;
+
+    overflow: hidden;
+
+    position: relative;
+}
+
+
+/* =========================
+   SLIDES
+========================= */
+
+.slides {
+    width: 100%;
+    height: 100%;
+
+    overflow: hidden;
+
+    position: relative;
+}
+
+
+/* =========================
+   SLIDESHOW
+========================= */
+
+.slideshow {
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    will-change: transform;
+}
+
+
+/* =========================
+   IMAGES
+========================= */
+
+.slideshow img {
+    width: 13vh;
+    height: 13vh;
+
+    object-fit: contain;
+
+    flex-shrink: 0;
+
+    margin: 8px 0;
+
+    display: block;
+}
+
+
+/* =========================
+   LEFT SIDE
+   TOP → BOTTOM
+========================= */
+
+.sideAside.down .slideshow {
+    animation: moveDown 35s linear infinite;
+}
+
+
+/* =========================
+   RIGHT SIDE
+   BOTTOM → TOP
+========================= */
+
+.sideAside.up .slideshow {
+    animation: moveUp 35s linear infinite;
+}
+
+/* =========================
+   DOWN
+========================= */
+
+@keyframes moveDown {
+
+    0% {
+        transform: translateY(-50%);
+    }
+
+    100% {
+        transform: translateY(0%);
+    }
+
+}
+
+
+/* =========================
+   UP
+========================= */
+
+@keyframes moveUp {
+
+    0% {
+        transform: translateY(0%);
+    }
+
+    100% {
+        transform: translateY(-50%);
+    }
+
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1000px) {
+
+    .slideshow img {
+        width: 6vh;
+        height: 6vh;
+    }
+
+}

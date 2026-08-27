@@ -1,0 +1,523 @@
+/* =========================================
+   TEAM PLAYER DATA PAGE
+========================================= */
+
+.team-player-data-page {
+    width: 100%;
+    min-height: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    box-sizing: border-box;
+    scrollbar-width: thin;
+    scrollbar-color: white #07150f;
+}
+
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+.team-player-data-page::-webkit-scrollbar {
+    width: 8px;
+}
+
+.team-player-data-page::-webkit-scrollbar-track {
+    background: #07150f;
+}
+
+.team-player-data-page::-webkit-scrollbar-thumb {
+    background: #d7d5d1;
+    border-radius: 10px;
+}
+
+.team-player-data-page::-webkit-scrollbar-thumb:hover {
+    background: white;
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+.team-player-data-page h1 {
+    margin: 15px 0 35px 0;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: white;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-shadow:
+        0 0 5px white;
+    flex-shrink: 0;
+}
+
+
+/* =========================================
+   PLAYER TABLE
+========================================= */
+
+.team-player-table {
+    width: 90%;
+
+    max-width: 1200px;
+
+    border-collapse: collapse;
+
+    background: rgba(255, 255, 255, 0.05);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.45);
+
+    display: block;
+
+    max-height: 65vh;
+
+    overflow-y: auto;
+    overflow-x: auto;
+
+    box-sizing: border-box;
+
+    flex-shrink: 0;
+}
+
+
+/* =========================================
+   TABLE HEADER + BODY
+========================================= */
+
+.team-player-table thead,
+.team-player-table tbody {
+    width: 100%;
+}
+
+
+/* =========================================
+   TABLE ROWS
+========================================= */
+
+.team-player-table thead tr,
+.team-player-table tbody tr {
+    display: table;
+
+    width: 100%;
+
+    table-layout: fixed;
+}
+
+
+/* =========================================
+   TABLE HEADER
+========================================= */
+
+.team-player-table thead {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-image: linear-gradient(to bottom, #03473d, #046e5e);
+}
+
+/* =========================================
+   HEADER CELLS
+========================================= */
+
+.team-player-table th {
+    padding: 18px 15px;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-align: center;
+    border-bottom: 2px solid white;
+    box-sizing: border-box;
+}
+
+/* =========================================
+   BODY CELLS
+========================================= */
+
+.team-player-table td {
+    padding: 18px 15px;
+    color: #f5f5f5;
+    font-size: 16px;
+    font-weight: 500;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+    box-sizing: border-box;
+    word-break: break-word;
+}
+
+
+/* =========================================
+   COLUMN WIDTHS
+========================================= */
+
+/* ID */
+
+.team-player-table th:nth-child(1),
+.team-player-table td:nth-child(1) {
+    width: 8%;
+}
+
+/* USERNAME */
+
+.team-player-table th:nth-child(2),
+.team-player-table td:nth-child(2) {
+    width: 20%;
+}
+
+/* EMAIL */
+
+.team-player-table th:nth-child(3),
+.team-player-table td:nth-child(3) {
+    width: 32%;
+}
+
+/* PASSWORD */
+
+.team-player-table th:nth-child(4),
+.team-player-table td:nth-child(4) {
+    width: 18%;
+}
+
+
+/* ACTION */
+
+.team-player-table th:nth-child(5),
+.team-player-table td:nth-child(5) {
+    width: 22%;
+}
+
+/* =========================================
+   ACTION COLUMN
+========================================= */
+
+.team-player-table td:last-child {
+    white-space: nowrap;
+}
+
+/* =========================================
+   EDIT BUTTON
+========================================= */
+
+.team-edit-btn {
+    padding: 9px 18px;
+    margin: 3px;
+    border: none;
+    border-radius: 6px;
+    background: white;
+    color: #07150f;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.team-edit-btn:hover {
+    background: white;
+    box-shadow: 0 5px 15px white;
+}
+
+
+/* =========================================
+   DELETE BUTTON
+========================================= */
+
+.team-delete-btn {
+    padding: 9px 18px;
+    margin: 3px;
+    border: none;
+    border-radius: 6px;
+    background: red;
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.team-delete-btn:hover {
+    background:  #03473d;
+    box-shadow:0 5px 15px white;
+}
+
+/* =========================================
+   UPDATE PLAYER FORM
+========================================= */
+
+.team-edit-player-form {
+    width: 90%;
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+    box-sizing: border-box;
+    flex-shrink: 0;
+}
+
+/* =========================================
+   UPDATE FORM TITLE
+========================================= */
+
+.team-edit-player-form h2 {
+    margin: 0 0 10px 0;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+/* =========================================
+   UPDATE FORM LABELS
+========================================= */
+
+.team-edit-player-form label {
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 3px;
+}
+
+/* =========================================
+   UPDATE FORM INPUTS
+========================================= */
+
+.team-edit-player-form input {
+    width: 100%;
+
+    padding: 11px 12px;
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    border-radius: 6px;
+
+    background: rgba(0, 0, 0, 0.25);
+
+    color: white;
+
+    outline: none;
+
+    font-size: 14px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   UPDATE BUTTON
+========================================= */
+
+.team-update-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 6px;
+    background: white;
+    color: #07150f;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+
+.team-update-btn:hover {
+    background: white;
+    box-shadow: 0 2px 15px white;
+}
+
+
+/* =========================================
+   CANCEL BUTTON
+========================================= */
+
+.team-cancel-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 3px;
+    border: none;
+    border-radius: 6px;
+    background: #777;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+
+.team-cancel-btn:hover {
+    background: gold;
+}
+
+
+/* =========================================
+   NO DATA MESSAGE
+========================================= */
+
+.team-player-data-page > p {
+    margin-top: 20px;
+    font-size: 18px;
+    color: white;
+    text-align: center;
+}
+
+
+/* =========================================
+   LOADING
+========================================= */
+
+.team-loading {
+    color: white !important;
+    font-size: 18px;
+}
+
+
+/* =========================================
+   ERROR
+========================================= */
+
+.team-error {
+    color: #ff6b6b !important;
+    font-size: 18px;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .team-player-data-page {
+        padding: 20px 10px;
+
+        overflow-y: auto;
+    }
+
+
+    .team-player-data-page h1 {
+        margin: 10px 0 25px 0;
+
+        font-size: 23px;
+
+        letter-spacing: 2px;
+    }
+
+
+    .team-player-table {
+        width: 100%;
+
+        max-height: 60vh;
+
+        border-radius: 10px;
+
+        overflow-x: auto;
+    }
+
+
+    .team-player-table th {
+        padding: 14px 8px;
+
+        font-size: 11px;
+
+        letter-spacing: 1px;
+    }
+
+
+    .team-player-table td {
+        padding: 14px 8px;
+
+        font-size: 12px;
+    }
+
+
+    .team-player-table th:nth-child(1),
+    .team-player-table td:nth-child(1) {
+        width: 8%;
+    }
+
+
+    .team-player-table th:nth-child(2),
+    .team-player-table td:nth-child(2) {
+        width: 20%;
+    }
+
+
+    .team-player-table th:nth-child(3),
+    .team-player-table td:nth-child(3) {
+        width: 32%;
+    }
+
+
+    .team-player-table th:nth-child(4),
+    .team-player-table td:nth-child(4) {
+        width: 18%;
+    }
+
+
+    .team-player-table th:nth-child(5),
+    .team-player-table td:nth-child(5) {
+        width: 22%;
+    }
+
+
+    .team-edit-btn,
+    .team-delete-btn {
+        padding: 7px 10px;
+
+        font-size: 11px;
+    }
+
+
+    .team-edit-player-form {
+        width: 100%;
+
+        margin-bottom: 30px;
+
+        padding: 20px;
+    }
+
+
+    .team-edit-player-form h2 {
+        font-size: 22px;
+    }
+
+
+    .team-edit-player-form label {
+        font-size: 14px;
+    }
+
+
+    .team-edit-player-form input {
+        padding: 10px;
+
+        font-size: 13px;
+    }
+
+
+    .team-update-btn,
+    .team-cancel-btn {
+        padding: 11px;
+
+        font-size: 14px;
+    }
+}

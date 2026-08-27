@@ -1,0 +1,171 @@
+/* =========================
+   HOME
+========================= */
+
+.formshome {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    overflow: hidden;
+}
+
+
+/* =========================
+   SIGNUP CARDS
+========================= */
+
+.formplayersignup,
+.formteamsignup {
+    width: 350px;
+    height: 400px;
+    padding: 25px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    flex-shrink: 0;
+}
+
+
+/* =========================
+   TITLE
+========================= */
+
+.formplayersignup h2,
+.formteamsignup h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 23px;
+    color: white;
+}
+
+
+/* =========================
+   LABEL
+========================= */
+
+.formplayersignup label,
+.formteamsignup label {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 15px;
+    color: white;
+}
+
+
+/* =========================
+   INPUT
+========================= */
+
+.formplayersignup input,
+.formteamsignup input {
+    width: 100%;
+    height: 40px;
+    padding: 10px;
+    border: 1px solid #000000;
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   INPUT FOCUS
+========================= */
+
+.formplayersignup input:focus,
+.formteamsignup input:focus {
+    border-color: black;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+.formplayersignup button,
+.formteamsignup button {
+    width: 100%;
+    height: 42px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 7px;
+    background-image: linear-gradient(to top,  #011714, #046e5e);
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* =========================
+   BUTTON HOVER
+========================= */
+
+.formplayersignup button:hover,
+.formteamsignup button:hover {
+    background-image: linear-gradient(to top, #046e5e, rgb(0, 0, 0));
+}
+
+
+/* =========================
+   SMALL SCREEN
+========================= */
+
+@media (max-width: 800px) {
+
+    .aside1,
+    .aside2 {
+        display: none;
+    }
+
+    .main {
+        width: 100%;
+    }
+
+    .formshome {
+        gap: 15px;
+    }
+
+    .formplayersignup,
+    .formteamsignup {
+        width: 45%;
+        height: 380px;
+    }
+}
+
+
+/* =========================
+   MOBILE SCREEN
+========================= */
+
+@media (max-width: 600px) {
+
+    .formshome {
+        flex-direction: column;
+
+        height: auto;
+
+        padding: 30px 15px;
+
+        overflow-y: auto;
+    }
+
+    .formplayersignup,
+    .formteamsignup {
+        width: 100%;
+        max-width: 350px;
+
+        height: auto;
+
+        min-height: 380px;
+    }
+}

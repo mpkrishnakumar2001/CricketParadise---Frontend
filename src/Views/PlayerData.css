@@ -1,0 +1,373 @@
+
+/* =========================================
+   PLAYER DATA PAGE
+========================================= */
+
+.player-data-page {
+    width: 100%;
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 30px;
+    color: white;
+
+    overflow: hidden;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+.player-data-page h1 {
+    margin: 15px 0 35px 0;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: white;
+    text-align: center;
+    flex-shrink: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* =========================================
+   PLAYER TABLE
+========================================= */
+
+.player-table {
+    width: 90%;
+    max-width: 1000px;
+
+    border-collapse: collapse;
+
+    background: rgba(255, 255, 255, 0.05);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.45);
+
+    display: block;
+
+    max-height: 65vh;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   TABLE ROW WIDTH
+========================================= */
+
+.player-table thead,
+.player-table tbody {
+    width: 100%;
+}
+
+
+/* Make header and body rows
+   use exactly the same width */
+
+.player-table thead tr,
+.player-table tbody tr {
+    display: table;
+
+    width: 100%;
+
+    table-layout: fixed;
+}
+
+
+/* =========================================
+   TABLE HEADER
+========================================= */
+
+.player-table thead {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-image: linear-gradient(to bottom, #03473d, #046e5e);
+}
+
+
+/* =========================================
+   HEADER CELLS
+========================================= */
+
+.player-table th {
+    padding: 18px 20px;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+    text-align: center;
+
+    border-bottom: 2px solid white;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   BODY CELLS
+========================================= */
+
+.player-table td {
+    padding: 18px 20px;
+
+    color: #f5f5f5;
+
+    font-size: 16px;
+
+    font-weight: 500;
+
+    text-align: center;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+
+    box-sizing: border-box;
+
+    word-break: break-word;
+}
+
+
+/* =========================================
+   COLUMN WIDTHS
+========================================= */
+
+/* ID */
+
+.player-table th:nth-child(1),
+.player-table td:nth-child(1) {
+    width: 12%;
+}
+
+
+/* USERNAME */
+
+.player-table th:nth-child(2),
+.player-table td:nth-child(2) {
+    width: 25%;
+}
+
+
+/* EMAIL */
+
+.player-table th:nth-child(3),
+.player-table td:nth-child(3) {
+    width: 40%;
+}
+
+
+/* PASSWORD */
+
+.player-table th:nth-child(4),
+.player-table td:nth-child(4) {
+    width: 23%;
+}
+
+
+
+
+/* =========================================
+   LAST ROW
+========================================= */
+
+.player-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+.player-table::-webkit-scrollbar {
+    width: 8px;
+
+    height: 8px;
+}
+
+
+/* Scrollbar background */
+
+.player-table::-webkit-scrollbar-track {
+    background: #07150f;
+
+    border-radius: 10px;
+}
+
+
+/* Scrollbar handle */
+
+.player-table::-webkit-scrollbar-thumb {
+    background: white;
+
+    border-radius: 10px;
+}
+
+
+/* Scrollbar hover */
+
+.player-table::-webkit-scrollbar-thumb:hover {
+    background: #ffffff;
+}
+
+
+/* =========================================
+   NO DATA MESSAGE
+========================================= */
+
+.player-data-page p {
+    margin-top: 20px;
+
+    font-size: 18px;
+
+    color: #ff6b6b;
+
+    text-align: center;
+}
+
+
+/* =========================================
+   BUTTON
+========================================= */
+
+.player-data-page button {
+    margin-top: 25px;
+
+    padding: 12px 30px;
+
+    border: none;
+
+    border-radius: 7px;
+
+    background: #f5c542;
+
+    color: #07150f;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+
+.player-data-page button:hover {
+    background: #ffffff;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 5px 20px rgba(245, 197, 66, 0.3);
+}
+
+
+/* =========================================
+   LOADING TEXT
+========================================= */
+
+.loading {
+    color: #f5c542 !important;
+
+    font-size: 18px;
+}
+
+
+/* =========================================
+   ERROR TEXT
+========================================= */
+
+.error {
+    color: #ff6b6b !important;
+
+    font-size: 18px;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .player-data-page {
+        padding: 20px 10px;
+    }
+
+
+    .player-data-page h1 {
+        margin: 10px 0 25px 0;
+
+        font-size: 23px;
+
+        letter-spacing: 2px;
+    }
+
+
+    .player-table {
+        width: 100%;
+
+        max-height: 65vh;
+
+        border-radius: 10px;
+    }
+
+
+    .player-table th {
+        padding: 14px 8px;
+
+        font-size: 12px;
+
+        letter-spacing: 1px;
+    }
+
+
+    .player-table td {
+        padding: 14px 8px;
+
+        font-size: 13px;
+    }
+
+
+    .player-table th:nth-child(1),
+    .player-table td:nth-child(1) {
+        width: 10%;
+    }
+
+
+    .player-table th:nth-child(2),
+    .player-table td:nth-child(2) {
+        width: 25%;
+    }
+
+
+    .player-table th:nth-child(3),
+    .player-table td:nth-child(3) {
+        width: 42%;
+    }
+
+
+    .player-table th:nth-child(4),
+    .player-table td:nth-child(4) {
+        width: 23%;
+    }
+}

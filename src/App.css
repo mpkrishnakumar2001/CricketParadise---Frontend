@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    overflow: hidden;
+}
+
+.thebody {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+
+
+/* ================= HEADER ================= */
+
+header{
+font-family: 'Bondrians';
+    src: url(Fonts/Bondrians.otf);
+}
+.navbars {
+    width: 100%;
+    height: 10vh;
+    flex-shrink: 0;
+    background-color: #046e5e;
+        /* background-color: rgb(183, 99, 31); */
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+}
+
+
+/* ================= LOGO ================= */
+
+.logo {
+    font-size: 5vh;
+
+
+    white-space: nowrap;
+}
+
+
+/* ================= NAVIGATION ================= */
+
+
+
+.navbars nav ul {
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    list-style: none;
+
+    padding: 0;
+    margin: 0;
+}
+
+.navbars nav ul li {
+    list-style: none;
+}
+
+.navbars nav ul li a {
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 5vh;
+
+
+    padding: 10px 15px;
+
+    white-space: nowrap;
+
+    transition: 0.3s;
+}
+
+.navbars nav ul li a:hover {
+    color: gold;
+}
+
+
+/* ================= CONTENT ================= */
+
+.content {
+    width: 100%;
+    height: 83vh;
+    flex-shrink: 0;
+    display: flex;
+    overflow: hidden;
+}
+
+
+/* ================= MAIN ================= */
+
+.main {
+    width: 85%;
+    height: 100%;
+    /* background-image: linear-gradient(to top, beige, rgb(58, 28, 3)); */
+    background-image: linear-gradient(to top, #000000, #046e5e);
+    padding: 15px;
+    display: flex;
+    overflow: hidden;
+}
+
+
+/* ================= FOOTER ================= */
+
+.footer {
+    width: 100%;
+    height: 7vh;
+    flex-shrink: 0;
+
+    background-color: black;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
